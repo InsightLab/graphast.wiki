@@ -11,6 +11,9 @@
 * Igo Ramalho Brilhante, José Antônio Fernandes de Macêdo, Franco Maria Nardini, Raffaele Perego, Chiara Renso: TripBuilder: A Tool for Recommending Sightseeing Tours. ECIR 2014: 771-774
 
 # 2013
+* Paolo Cintia, Roberto Trasarti, José Antônio Fernandes de Macêdo, Livia Almada, Camila Ferreira Costa:
+[A Gravity Model for Speed Estimation over Road Network](http://ieeexplore.ieee.org/document/6569079/?arnumber=6569079). MDM (2) 2013: 136-141
+
 * Camila F. Costa, Mario A. Nascimento, José Antônio Fernandes de Macêdo, Javam C. Machado: Nearest neighbor queries with service time constraints in time-dependent road networks. MobiGIS 2013: 22-29
 
 * Igo Ramalho Brilhante, José Antônio Fernandes de Macêdo, Franco Maria Nardini, Raffaele Perego, Chiara Renso: Where shall we go today?: planning touristic tours with tripbuilder. CIKM 2013: 757-762 Paolo Cintia, Roberto Trasarti, José Antônio Fernandes de Macêdo, Livia Almada, Camila Fereira: A Gravity Model for Speed Estimation over Road Network. MDM (2) 2013: 136-141
