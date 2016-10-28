@@ -12,7 +12,7 @@
 
 # 2013
 * Paolo Cintia, Roberto Trasarti, José Antônio Fernandes de Macêdo, Livia Almada, Camila Ferreira Costa:
-[A Gravity Model for Speed Estimation over Road Network](http://ieeexplore.ieee.org/document/6569079/?arnumber=6569079). MDM (2) 2013: 136-141
+[A Gravity Model for Speed Estimation over Road Network](http://ieeexplore.ieee.org/document/6569079/?arnumber=6569079). MDM (2) 2013: 136-141. [BibTeX](https://scholar.googleusercontent.com/scholar.bib?q=info:KlB6CdlBF2kJ:scholar.google.com/&output=citation&scisig=AAGBfm0AAAAAWBOLTyBTOwxbwZNzTWgyDvAesQzaIS1T&scisf=4&ct=citation&cd=-1&hl=en)
 
 * Camila F. Costa, Mario A. Nascimento, José Antônio Fernandes de Macêdo, Javam C. Machado: Nearest neighbor queries with service time constraints in time-dependent road networks. MobiGIS 2013: 22-29
 
