@@ -19,4 +19,4 @@
 * Igo Ramalho Brilhante, José Antônio Fernandes de Macêdo, Franco Maria Nardini, Raffaele Perego, Chiara Renso: Where shall we go today?: planning touristic tours with tripbuilder. CIKM 2013: 757-762 Paolo Cintia, Roberto Trasarti, José Antônio Fernandes de Macêdo, Livia Almada, Camila Fereira: A Gravity Model for Speed Estimation over Road Network. MDM (2) 2013: 136-141
 
 # 2012
-* Lívia A. Cruz, Mario A. Nascimento, José Antônio Fernandes de Macêdo: k-Nearest Neighbors Queries in Time-Dependent Road Networks. JIDM 3(3): 211-226 (2012)
+* Lívia A. Cruz, Mario A. Nascimento, José Antônio Fernandes de Macêdo: [k-Nearest Neighbors Queries in Time-Dependent Road Networks](https://seer.ufmg.br/index.php/jidm/article/view/187). JIDM 3(3): 211-226 (2012). [BibTeX](https://scholar.googleusercontent.com/scholar.bib?q=info:E7mx84OnD9sJ:scholar.google.com/&output=citation&scisig=AAGBfm0AAAAAWBOM60o53iMFrs_5Gs4aiuNZeMOfNWqp&scisf=4&ct=citation&cd=-1&hl=en)
