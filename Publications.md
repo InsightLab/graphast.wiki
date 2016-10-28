@@ -1,7 +1,7 @@
 # 2015
 * Igo Ramalho Brilhante, José Antônio Fernandes de Macêdo, Franco Maria Nardini, Raffaele Perego, Chiara Renso: On planning sightseeing tours with TripBuilder. Inf. Process. Manage. 51(2): 1-15 (2015)
 
-* Regis Pires Magalhães, Gustavo Coutinho, José Antônio Fernandes de Macêdo, Camila Ferreira, Lívia A. Cruz, Mario A. Nascimento, Igo Brilhante, Josué Machado, Vânia Vidal: [Graphast: an extensible framework for building applications on time-dependent networks](http://dl.acm.org/citation.cfm?doid=2820783.2820791 target="_blank"). SIGSPATIAL/GIS 2015: 93:1-93:4. 
+* Regis Pires Magalhães, Gustavo Coutinho, José Antônio Fernandes de Macêdo, Camila Ferreira, Lívia A. Cruz, Mario A. Nascimento, Igo Brilhante, Josué Machado, Vânia Vidal: [Graphast: an extensible framework for building applications on time-dependent networks](http://dl.acm.org/citation.cfm?doid=2820783.2820791). SIGSPATIAL/GIS 2015: 93:1-93:4. 
 
 * Camila Ferreira Costa (Federal University of Ceará, Brazil), Mario Nascimento (University of Alberta, Canada), Jose Macedo (Federal University of Ceara, Brazil), Yannis Theodoridis (University of Piraeus, Greece), Nikos Pelekis (University of Piraeus, Greece), Javam Machado (UFC, Brazil) Optimal Time-dependent Sequenced Route Queries in Road Networks. ACM SIGSPATIAL 2015.
 
