@@ -1,3 +1,24 @@
+# 2016
+* Ticiana L. Coelho da Silva, Karine Zeitouni, José Antônio Fernandes de Macêdo, Marco A. Casanova: [On-Line Mobility Pattern Discovering using Trajectory Data](http://openproceedings.org/2016/conf/edbt/paper-314.pdf). EDBT 2016: 682-683.
+
+* Cleilton L. Rocha, Igo Ramalho Brilhante, Francesco Lettich, José Antônio Fernandes de Macêdo, Alessandra Raffaetà, Rossana M. de Castro Andrade, Salvatore Orlando: [TPRED: a Spatio-Temporal Location Predictor Framework](http://dl.acm.org/citation.cfm?doid=2938503.2938544). IDEAS 2016: 34-42
+
+* Samara Martins do Nascimento, Mirla Rafaela Rafael Braga Chucre, José Antônio Fernandes de Macêdo, José Maria Monteiro, Marco Antonio Casanova: [On computing temporal functions for a time-dependent networks using trajectory data](http://dl.acm.org/citation.cfm?doid=2938503.2938542). IDEAS 2016: 236-241.
+
+* Ticiana L. Coelho da Silva, Karine Zeitouni, José Antônio Fernandes de Macêdo, Marco A. Casanova:
+[CUTiS: optimized online ClUstering of Trajectory data Stream](http://dl.acm.org/citation.cfm?doid=2938503.2938516). IDEAS 2016: 296-301.
+
+* Chiara Renso, José Antônio Fernandes de Macêdo, Franco Maria Nardini, Raffaele Perego, Igo Ramalho Brilhante:
+[User-Item Group Formation with GroupFinder](http://ceur-ws.org/Vol-1653/paper_9.pdf). IIR 2016.
+
+* Igo Ramalho Brilhante, José Antônio Fernandes de Macêdo, Franco Maria Nardini, Raffaele Perego, Chiara Renso:
+[Group Finder: An Item-Driven Group Formation Framework](http://ieeexplore.ieee.org/document/7517773/). MDM 2016: 8-17.
+
+* Mirla Rafaela Rafael Braga Chucre, Samara Martins do Nascimento, José Antônio Fernandes de Macêdo, José Maria Monteiro, Marco Antonio Casanova: [Taxi, Please! A Nearest Neighbor Query in Time-Dependent Road Networks](http://ieeexplore.ieee.org/document/7517793/). MDM 2016: 180-185.
+
+* Ticiana L. Coelho da Silva, Karine Zeitouni, José Antônio Fernandes de Macêdo, Marco A. Casanova:
+[A Framework for Online Mobility Pattern Discovery from Trajectory Data Streams](http://ieeexplore.ieee.org/document/7517822/). MDM 2016: 365-368.
+
 # 2015
 * Igo Ramalho Brilhante, José Antônio Fernandes de Macêdo, Franco Maria Nardini, Raffaele Perego, Chiara Renso: [On planning sightseeing tours with TripBuilder](http://www.sciencedirect.com/science/article/pii/S0306457314000922). Inf. Process. Manage. 51(2): 1-15 (2015).
 
