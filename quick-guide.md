@@ -3,7 +3,7 @@
 > Note: this guide is for the Graphast version that is in the Develop branch
 
 ## Creating a graph
-First of all, we must know that there are three basic structures in Graphast: Node, Edge and Graph.
+First of all, we must know that there are three basic structures in Graphast: _Node_, _Edge_ and _Graph_.
 
 So let's create a graph, in this case, one with 5 nodes and 7 edges:
 
@@ -34,7 +34,9 @@ We have our graph g with some nodes, edges and weights. Now we want to do querie
 
 Graphast uses the so called strategies to do so. In this example we'll use the DijkstraStrategy. The strategy argument is a Graph. 
 
-The strategy run method do the query, in this case, a shortest path between the 2 nodes passed(by Node ID) as arguments, if the second Node is null, then the run method will return the shortest paths between the first Node and all graph's Nodes. The return is a DistanceVector.
+The strategy _run_ method do the query, in this case, a shortest path between the 2 nodes passed(by Node ID) as arguments, if the second Node is null, then the _run_ method will return the shortest paths between the first Node and all graph's Nodes. The return is a _DistanceVector_.
+
+Example:
 
 ```java
 ShortestPathStrategy strategy = new DijkstraStrategy(g);
