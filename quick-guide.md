@@ -29,3 +29,14 @@ g.addEdges(e0, e2, e4, e1, e6, e5, e3);
 ```
 > Note: the Node's argument is an ID, the Edge's arguments are Node IDs, weight and a flag to say that is bidirectional
 
+## Doing queries
+We have our graph g with some nodes, edges and weights. Now we want to do queries in g.
+
+Graphast uses the so called strategies to do so. In this example we'll use the DijkstraStrategy. The strategy argument is a Graph. 
+
+The strategy run method do the query, in this case, a shortest path between the 2 nodes passed(by Node ID) as arguments, if the second Node is null, then the run method will return the shortest paths between the first Node and all graph's Nodes. The return is a DistanceVector.
+
+```java
+ShortestPathStrategy strategy = new DijkstraStrategy(g);
+DistanceVector vector = strategy.run(1, 3);
+```
